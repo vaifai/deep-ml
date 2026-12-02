@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**102** solved · 85 problems · 6 labs · 11 math · 0 intuition
+**103** solved · 85 problems · 6 labs · 12 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -115,6 +115,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Attention as a Soft Dictionary Lookup](https://www.deep-ml.com/math-problems/133) | easy | 2026-12-02 | [solution](math/0133-attention-as-a-soft-dictionary-lookup) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-10-30 | [solution](math/0018-descriptive-statistics) |
+| [Kernel Regression Is Attention with Training Points as Keys](https://www.deep-ml.com/math-problems/482) | easy | 2026-12-02 | [solution](math/0482-kernel-regression-is-attention-with-training-points-as-keys) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-10-30 | [solution](math/0030-ml-workflow-basics) |
 | [What the Bias Term Buys: Affine Maps, the Bias Gradient and When It Is Redundant](https://www.deep-ml.com/math-problems/277) | easy | 2026-11-02 | [solution](math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant) |
 | [Backprop for a One-Hidden-Layer ReLU Softmax MLP in Matrix Form](https://www.deep-ml.com/math-problems/471) | medium | 2026-11-03 | [solution](math/0471-backprop-for-a-one-hidden-layer-relu-softmax-mlp-in-matrix-form) |
