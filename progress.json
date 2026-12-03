@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:28:21.763Z",
+  "generated_at": "2026-12-03T14:23:07.586Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1315,6 +1315,17 @@
       "path": "math/0482-kernel-regression-is-attention-with-training-points-as-keys",
       "first_solved_at": "2026-12-02T20:28:20.984Z",
       "last_pushed_at": "2026-12-02T20:28:20.984Z"
+    },
+    "math:134": {
+      "kind": "math",
+      "id": "134",
+      "title": "Scaled Dot-Product Variance: Why Divide by the Square Root of d",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/134",
+      "path": "math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d",
+      "first_solved_at": "2026-12-03T14:23:04.678Z",
+      "last_pushed_at": "2026-12-03T14:23:04.678Z"
     }
   }
 }
