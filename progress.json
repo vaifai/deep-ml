@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:28:11.687Z",
+  "generated_at": "2026-12-04T07:28:11.008Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1337,6 +1337,17 @@
       "path": "math/0230-why-scale-by-sqrt-d-k",
       "first_solved_at": "2026-12-03T14:28:10.844Z",
       "last_pushed_at": "2026-12-03T14:28:10.844Z"
+    },
+    "math:231": {
+      "kind": "math",
+      "id": "231",
+      "title": "Multi-Head Attention: Parameters and FLOPs per Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/231",
+      "path": "math/0231-multi-head-attention-parameters-and-flops-per-layer",
+      "first_solved_at": "2026-12-04T07:28:10.158Z",
+      "last_pushed_at": "2026-12-04T07:28:10.158Z"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**105** solved · 85 problems · 6 labs · 14 math · 0 intuition
+**106** solved · 85 problems · 6 labs · 15 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -122,6 +122,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-11-02 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Forward Mode versus Reverse Mode: What a Jacobian Costs](https://www.deep-ml.com/math-problems/470) | medium | 2026-11-04 | [solution](math/0470-forward-mode-versus-reverse-mode-what-a-jacobian-costs) |
 | [Matrix Calculus Identities](https://www.deep-ml.com/math-problems/35) | medium | 2026-11-03 | [solution](math/0035-matrix-calculus-identities) |
+| [Multi-Head Attention: Parameters and FLOPs per Layer](https://www.deep-ml.com/math-problems/231) | medium | 2026-12-04 | [solution](math/0231-multi-head-attention-parameters-and-flops-per-layer) |
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-11-02 | [solution](math/0003-neural-network-derivatives) |
 | [Perceptron Convergence Bound](https://www.deep-ml.com/math-problems/129) | medium | 2026-11-10 | [solution](math/0129-perceptron-convergence-bound) |
 | [Scaled Dot-Product Variance: Why Divide by the Square Root of d](https://www.deep-ml.com/math-problems/134) | medium | 2026-12-03 | [solution](math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d) |
