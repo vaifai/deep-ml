@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**106** solved · 85 problems · 6 labs · 15 math · 0 intuition
+**107** solved · 85 problems · 6 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -126,6 +126,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-11-02 | [solution](math/0003-neural-network-derivatives) |
 | [Perceptron Convergence Bound](https://www.deep-ml.com/math-problems/129) | medium | 2026-11-10 | [solution](math/0129-perceptron-convergence-bound) |
 | [Scaled Dot-Product Variance: Why Divide by the Square Root of d](https://www.deep-ml.com/math-problems/134) | medium | 2026-12-03 | [solution](math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d) |
+| [Self-Attention, Recurrence and Convolution: Cost, Sequential Steps and Path Length](https://www.deep-ml.com/math-problems/484) | medium | 2026-12-04 | [solution](math/0484-self-attention-recurrence-and-convolution-cost-sequential-steps-and-path-length) |
 | [Variance Preservation and He/Glorot Scaling](https://www.deep-ml.com/math-problems/131) | medium | 2026-11-09 | [solution](math/0131-variance-preservation-and-he-glorot-scaling) |
 | [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-12-03 | [solution](math/0230-why-scale-by-sqrt-d-k) |
 

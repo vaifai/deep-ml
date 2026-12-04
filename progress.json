@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:28:11.008Z",
+  "generated_at": "2026-12-04T12:05:03.601Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1348,6 +1348,17 @@
       "path": "math/0231-multi-head-attention-parameters-and-flops-per-layer",
       "first_solved_at": "2026-12-04T07:28:10.158Z",
       "last_pushed_at": "2026-12-04T07:28:10.158Z"
+    },
+    "math:484": {
+      "kind": "math",
+      "id": "484",
+      "title": "Self-Attention, Recurrence and Convolution: Cost, Sequential Steps and Path Length",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/484",
+      "path": "math/0484-self-attention-recurrence-and-convolution-cost-sequential-steps-and-path-length",
+      "first_solved_at": "2026-12-04T12:04:52.757Z",
+      "last_pushed_at": "2026-12-04T12:04:52.757Z"
     }
   }
 }
