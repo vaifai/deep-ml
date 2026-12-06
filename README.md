@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**110** solved · 88 problems · 6 labs · 16 math · 0 intuition
+**111** solved · 89 problems · 6 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Build an MLP with nn.Sequential](https://www.deep-ml.com/problems/887) | easy | 2026-11-21 | [solution](problems/0887-build-an-mlp-with-nn-sequential) |
 | [Calculate Number of Parameters in Neural Network](https://www.deep-ml.com/problems/371) | easy | 2026-11-12 | [solution](problems/0371-calculate-number-of-parameters-in-neural-network) |
 | [Compute a Gradient with PyTorch Autograd](https://www.deep-ml.com/problems/884) | easy | 2026-11-20 | [solution](problems/0884-compute-a-gradient-with-pytorch-autograd) |
+| [Construct Causal Attention Mask via tril and triu Methods](https://www.deep-ml.com/problems/965) | easy | 2026-12-06 | [solution](problems/0965-construct-causal-attention-mask-via-tril-and-triu-methods) |
 | [Create a Float Tensor from a Python List](https://www.deep-ml.com/problems/880) | easy | 2026-11-20 | [solution](problems/0880-create-a-float-tensor-from-a-python-list) |
 | [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2026-11-20 | [solution](problems/1220-create-and-inspect-a-tensor) |
 | [Derivatives of Activation Functions](https://www.deep-ml.com/problems/217) | easy | 2026-11-02 | [solution](problems/0217-derivatives-of-activation-functions) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:54:51.611Z",
+  "generated_at": "2026-12-06T16:29:42.615Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1398,6 +1398,19 @@
       "last_pushed_at": "2026-12-06T13:54:50.948Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:965": {
+      "kind": "problem",
+      "id": "965",
+      "title": "Construct Causal Attention Mask via tril and triu Methods",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/965",
+      "path": "problems/0965-construct-causal-attention-mask-via-tril-and-triu-methods",
+      "first_solved_at": "2026-12-06T16:29:41.901Z",
+      "last_pushed_at": "2026-12-06T16:29:41.901Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
